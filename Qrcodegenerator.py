@@ -10,8 +10,5 @@ upi_id = input("Enter the UPI ID: ")
 #mc merchant code
 
 bank_url = f'upi://pay?pa={upi_id}&pn=Recipient%20Name&mc=1234'
-paytm_url = f'upi://pay?pa={upi_id}&pn=Recipient%20Name&mc=1234'
-amazon_url = f'upi://pay?pa={upi_id}&pn=Recipient%20Name&mc=1234'
-bank_qr = qrcode.make(phonepe_url)
+bank_qr = qrcode.make(bank_url)
 bank_qr.save('UPIQR.png')
-
